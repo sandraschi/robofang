@@ -174,7 +174,7 @@ fn stop_managed_child(state: &BackendProcess) {
 pub fn spawn_backend(app: AppHandle, state: &BackendProcess) -> Result<String, String> {
     stop_managed_child(state);
     if !free_port(BACKEND_PORT) {
-        let msg = format!("Could not free port {BACKEND_PORT} after 240s â€” TIME_WAIT not cleared");
+        let msg = format!("Could not free port {BACKEND_PORT} after 240s - TIME_WAIT not cleared");
         log_line(&app, &msg);
         return Err(msg);
     }
