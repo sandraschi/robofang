@@ -524,7 +524,7 @@ python examples/vrchat_avatar_control.py --vrm path/to/your/model.vrm --demo
 ```
 
 
-## ðŸ”§ Configuration
+## 🔧 Configuration
 
 ### OSC Settings
 
@@ -574,7 +574,7 @@ config.parameter_mappings = {
 ```
 
 
-## ðŸ¤– Integration with Other MCP Services
+## 🤖 Integration with Other MCP Services
 
 ### OSCMCP Integration
 
@@ -615,7 +615,7 @@ await integrator.set_expression("happy", 1.0)
 
 ```
 
-## ðŸ“š API Reference
+## 📚 API Reference
 
 ### VRChatOSCServer
 
@@ -670,7 +670,7 @@ High-level integration with MCP ecosystem.
 
 - `set_expression(expression, strength=1.0)`: Set a facial expression
 
-## ðŸ›  Development
+## 🛠 Development
 
 ### Setup
 
@@ -751,15 +751,15 @@ flake8
 
 ```
 
-## ðŸ¤ Contributing
+## 🤝 Contributing
 
 Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) for details.
 
-## ðŸ“„ License
+## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## ðŸ“œ Credits
+## 📜 Credits
 
 - VRM Consortium for the [VRM specification](https://vrm.dev/)
 
@@ -770,7 +770,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Made with â¤ï¸ by [Your Name] | [GitHub](https://github.com/yourusername)
+Made with ❤️ by [Your Name] | [GitHub](https://github.com/yourusername)
 
 
 ## 🌐 Webapp Dashboard
