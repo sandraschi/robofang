@@ -8,7 +8,7 @@ All providers are wrapped in a single call: query_cloud_adviser().
 
 URL scheme in ROBOFANG_COUNCIL_MODELS / --tiebreaker flag:
     groq://llama-3.1-8b-instant
-    deepseek://deepseek-reasoner
+    deepseek://deepseek-flash
     together://Qwen/Qwen2.5-72B-Instruct-Turbo
     hf://deepseek-ai/DeepSeek-R1-Distill-Qwen-32B
     openai://gpt-4o-mini
@@ -61,7 +61,7 @@ def parse_cloud_url(url: str) -> dict[str, str]:
 
     Examples:
         groq://llama-3.1-8b-instant            → provider=groq, model=llama-3.1-8b-instant
-        deepseek://deepseek-reasoner           → provider=deepseek, model=deepseek-reasoner
+        deepseek://deepseek-flash           → provider=deepseek, model=deepseek-flash
         hf://Qwen/Qwen2.5-72B-Instruct        → provider=hf, model=Qwen/Qwen2.5-72B-Instruct
         together://org/model-name              → provider=together, model=org/model-name
         openai://gpt-4o-mini                   → provider=openai, model=gpt-4o-mini

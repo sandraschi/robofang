@@ -54,18 +54,13 @@
             "api_base": "https://api.deepseek.com",
             "env_key": "DEEPSEEK_API_KEY",
             "protocol": "openai_compat",
-            "cost_per_m": 0.14,
+            "cost_per_m": 0.15,
             "models": {
-                "deepseek-chat": {
-                    "cost_per_m": 0.28,
-                    "specialty": "general, coding, instruction following — very cheap",
-                    "context_k": 64
-                },
-                "deepseek-reasoner": {
-                    "cost_per_m": 0.55,
-                    "specialty": "chain-of-thought reasoning, math, adversarial analysis",
-                    "context_k": 64,
-                    "note": "DeepSeek-R1 — best for adversarial council tiebreaker"
+                "deepseek-flash": {
+                    "cost_per_m": 0.60,
+                    "specialty": "general, coding, reasoning via reasoning_effort, tool use - very cheap",
+                    "context_k": 1024,
+                    "note": "DeepSeek-V4.1-Flash; replaces retired deepseek-chat and deepseek-reasoner"
                 }
             }
         },

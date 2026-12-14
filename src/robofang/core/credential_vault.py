@@ -326,7 +326,7 @@ class AgentVault:
             "anthropic", "https://api.anthropic.com", "ANTHROPIC_API_KEY", "claude-sonnet-4-20250514"
         )
         self.register_provider("openai", "https://api.openai.com", "OPENAI_API_KEY", "gpt-4o")
-        self.register_provider("deepseek", "https://api.deepseek.com", "DEEPSEEK_API_KEY", "deepseek-chat")
+        self.register_provider("deepseek", "https://api.deepseek.com", "DEEPSEEK_API_KEY", "deepseek-flash")
         self.register_provider("groq", "https://api.groq.com/openai", "GROQ_API_KEY", "")
         self.register_provider("ollama", "http://localhost:11434", "OLLAMA_URL", "")
 
