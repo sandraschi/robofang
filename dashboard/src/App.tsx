@@ -12,6 +12,7 @@ import Logger from './pages/Logger.tsx';
 import Status from './pages/Status.tsx';
 import Help from './pages/Help.tsx';
 import Chat from './pages/Chat.tsx';
+import AvatarDemo from './pages/AvatarDemo.tsx';
 import Timeline from './pages/Timeline.tsx';
 import KitchenSink from './pages/KitchenSink.tsx';
 import Settings from './pages/Settings.tsx';
@@ -57,6 +58,7 @@ function App() {
           <Route path="/apps" element={<Apps />} />
           <Route path="/help" element={<Help />} />
           <Route path="/chat" element={<Chat />} />
+          <Route path="/avatar-demo" element={<AvatarDemo />} />
           <Route path="/timeline" element={<Timeline />} />
           <Route path="/kitchen-sink" element={<KitchenSink />} />
           <Route path="/settings" element={<Settings />} />
