@@ -98,3 +98,6 @@ mcpb/src/
 
 # Coverage output
 .coverage
+
+# Local symlink to mcp-central-docs (absolute path; dangling in any clone, BUG-100)
+scripts/backup-repo.ps1
